@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-05 17:49:30 JST",
+  "timestamp": "2026-12-06 17:35:04 JST",
   "sites": [
     {
       "name": "musclelove-blog",
@@ -10,7 +10,7 @@
         "http": {
           "status_code": 200,
           "ok": true,
-          "response_time_sec": 0.15
+          "response_time_sec": 0.17
         },
         "css": {
           "has_stylesheet": false,
@@ -60,7 +60,7 @@
           "ok": true
         }
       },
-      "response_time_sec": 0.15,
+      "response_time_sec": 0.17,
       "score": {
         "total": 11,
         "passed": 5,
@@ -91,7 +91,7 @@
         "images": {
           "images": [
             {
-              "url": "https://pics.dmm.co.jp/digital/video/1fns00289/1fns00289pl.jpg",
+              "url": "https://pics.dmm.co.jp/digital/video/savr01278/savr01278pl.jpg",
               "status": 200,
               "ok": true
             },
@@ -139,7 +139,7 @@
           "ok": true
         },
         "last_commit": {
-          "last_commit": "2026-12-05T00:04:25Z",
+          "last_commit": "2026-12-06T01:37:16Z",
           "ok": true
         }
       },
@@ -160,7 +160,7 @@
         "http": {
           "status_code": 200,
           "ok": true,
-          "response_time_sec": 0.1
+          "response_time_sec": 0.13
         },
         "css": {
           "has_stylesheet": true,
@@ -184,7 +184,7 @@
               "ok": false
             },
             {
-              "url": "https://pics.dmm.co.jp/digital/video/vrkm01993/vrkm01993pl.jpg",
+              "url": "https://pics.dmm.co.jp/digital/video/vrkm01998/vrkm01998pl.jpg",
               "status": 405,
               "ok": false
             }
@@ -222,11 +222,11 @@
           "ok": true
         },
         "last_commit": {
-          "last_commit": "2026-12-05T00:04:42Z",
+          "last_commit": "2026-12-06T01:37:34Z",
           "ok": true
         }
       },
-      "response_time_sec": 0.1,
+      "response_time_sec": 0.13,
       "score": {
         "total": 11,
         "passed": 9,
@@ -243,7 +243,7 @@
         "http": {
           "status_code": 200,
           "ok": true,
-          "response_time_sec": 0.11
+          "response_time_sec": 0.09
         },
         "css": {
           "has_stylesheet": true,
@@ -267,7 +267,7 @@
               "ok": true
             },
             {
-              "url": "https://pics.dmm.co.jp/digital/video/h_113tameg00008/h_113tameg00008pl.jpg",
+              "url": "https://pics.dmm.co.jp/digital/video/mrec00018/mrec00018pl.jpg",
               "status": 200,
               "ok": true
             }
@@ -305,11 +305,11 @@
           "ok": true
         },
         "last_commit": {
-          "last_commit": "2026-12-05T00:03:30Z",
+          "last_commit": "2026-12-06T01:36:01Z",
           "ok": true
         }
       },
-      "response_time_sec": 0.11,
+      "response_time_sec": 0.09,
       "score": {
         "total": 11,
         "passed": 10,
@@ -372,7 +372,7 @@
           "ok": true
         },
         "last_commit": {
-          "last_commit": "2026-12-05T00:04:42Z",
+          "last_commit": "2026-12-06T01:37:27Z",
           "ok": true
         }
       },
@@ -393,7 +393,7 @@
         "http": {
           "status_code": 200,
           "ok": true,
-          "response_time_sec": 0.12
+          "response_time_sec": 0.1
         },
         "css": {
           "has_stylesheet": true,
@@ -455,11 +455,11 @@
           "ok": true
         },
         "last_commit": {
-          "last_commit": "2026-12-05T00:04:38Z",
+          "last_commit": "2026-12-06T01:37:25Z",
           "ok": true
         }
       },
-      "response_time_sec": 0.12,
+      "response_time_sec": 0.1,
       "score": {
         "total": 11,
         "passed": 10,
@@ -476,7 +476,7 @@
         "http": {
           "status_code": 200,
           "ok": true,
-          "response_time_sec": 0.09
+          "response_time_sec": 0.1
         },
         "css": {
           "has_stylesheet": false,
@@ -522,11 +522,11 @@
           "ok": true
         },
         "last_commit": {
-          "last_commit": "2026-12-05T00:04:20Z",
+          "last_commit": "2026-12-06T01:37:10Z",
           "ok": true
         }
       },
-      "response_time_sec": 0.09,
+      "response_time_sec": 0.1,
       "score": {
         "total": 11,
         "passed": 5,
@@ -589,7 +589,7 @@
           "ok": true
         },
         "last_commit": {
-          "last_commit": "2026-12-05T00:04:03Z",
+          "last_commit": "2026-12-06T01:36:20Z",
           "ok": true
         }
       },
@@ -610,7 +610,7 @@
         "http": {
           "status_code": 200,
           "ok": true,
-          "response_time_sec": 0.1
+          "response_time_sec": 0.19
         },
         "css": {
           "has_stylesheet": true,
@@ -634,7 +634,7 @@
               "ok": true
             },
             {
-              "url": "https://doujin-assets.dmm.co.jp/digital/comic/d_778609/d_778609pl.jpg",
+              "url": "https://doujin-assets.dmm.co.jp/digital/game/d_842930/d_842930pl.jpg",
               "status": 200,
               "ok": true
             }
@@ -672,11 +672,11 @@
           "ok": true
         },
         "last_commit": {
-          "last_commit": "2026-12-04T00:09:35Z",
+          "last_commit": "2026-12-06T01:43:05Z",
           "ok": true
         }
       },
-      "response_time_sec": 0.1,
+      "response_time_sec": 0.19,
       "score": {
         "total": 11,
         "passed": 11,
