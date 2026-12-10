@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-09 21:22:53 JST",
+  "timestamp": "2026-12-11 00:05:33 JST",
   "sites": [
     {
       "name": "musclelove-blog",
@@ -10,7 +10,7 @@
         "http": {
           "status_code": 200,
           "ok": true,
-          "response_time_sec": 0.37
+          "response_time_sec": 0.36
         },
         "css": {
           "has_stylesheet": false,
@@ -60,7 +60,7 @@
           "ok": true
         }
       },
-      "response_time_sec": 0.37,
+      "response_time_sec": 0.36,
       "score": {
         "total": 11,
         "passed": 5,
@@ -91,7 +91,7 @@
         "images": {
           "images": [
             {
-              "url": "https://pics.dmm.co.jp/digital/video/savr01278/savr01278pl.jpg",
+              "url": "https://pics.dmm.co.jp/digital/video/59hez00951/59hez00951pl.jpg",
               "status": 200,
               "ok": true
             },
@@ -139,7 +139,7 @@
           "ok": true
         },
         "last_commit": {
-          "last_commit": "2026-12-09T00:03:30Z",
+          "last_commit": "2026-12-10T00:03:35Z",
           "ok": true
         }
       },
@@ -160,7 +160,7 @@
         "http": {
           "status_code": 200,
           "ok": true,
-          "response_time_sec": 0.09
+          "response_time_sec": 0.16
         },
         "css": {
           "has_stylesheet": true,
@@ -184,7 +184,7 @@
               "ok": false
             },
             {
-              "url": "https://pics.dmm.co.jp/digital/video/vrkm01998/vrkm01998pl.jpg",
+              "url": "https://pics.dmm.co.jp/digital/video/vrkm01974/vrkm01974pl.jpg",
               "status": 405,
               "ok": false
             }
@@ -222,11 +222,11 @@
           "ok": true
         },
         "last_commit": {
-          "last_commit": "2026-12-09T00:03:45Z",
+          "last_commit": "2026-12-10T00:03:49Z",
           "ok": true
         }
       },
-      "response_time_sec": 0.09,
+      "response_time_sec": 0.16,
       "score": {
         "total": 11,
         "passed": 9,
@@ -243,7 +243,7 @@
         "http": {
           "status_code": 200,
           "ok": true,
-          "response_time_sec": 0.09
+          "response_time_sec": 0.06
         },
         "css": {
           "has_stylesheet": true,
@@ -257,12 +257,12 @@
         "images": {
           "images": [
             {
-              "url": "https://pics.dmm.co.jp/digital/video/ymlw00083/ymlw00083pl.jpg",
+              "url": "https://pics.dmm.co.jp/digital/video/59hez00951/59hez00951pl.jpg",
               "status": 200,
               "ok": true
             },
             {
-              "url": "https://pics.dmm.co.jp/digital/video/mrec00018/mrec00018pl.jpg",
+              "url": "https://pics.dmm.co.jp/digital/video/ymlw00083/ymlw00083pl.jpg",
               "status": 200,
               "ok": true
             },
@@ -305,11 +305,11 @@
           "ok": true
         },
         "last_commit": {
-          "last_commit": "2026-12-08T00:02:35Z",
+          "last_commit": "2026-12-10T00:02:56Z",
           "ok": true
         }
       },
-      "response_time_sec": 0.09,
+      "response_time_sec": 0.06,
       "score": {
         "total": 11,
         "passed": 10,
@@ -326,7 +326,7 @@
         "http": {
           "status_code": 200,
           "ok": true,
-          "response_time_sec": 0.08
+          "response_time_sec": 0.1
         },
         "css": {
           "has_stylesheet": false,
@@ -372,11 +372,11 @@
           "ok": true
         },
         "last_commit": {
-          "last_commit": "2026-12-09T00:03:39Z",
+          "last_commit": "2026-12-10T00:03:48Z",
           "ok": true
         }
       },
-      "response_time_sec": 0.08,
+      "response_time_sec": 0.1,
       "score": {
         "total": 11,
         "passed": 5,
@@ -393,7 +393,7 @@
         "http": {
           "status_code": 200,
           "ok": true,
-          "response_time_sec": 0.13
+          "response_time_sec": 0.07
         },
         "css": {
           "has_stylesheet": true,
@@ -407,7 +407,7 @@
         "images": {
           "images": [
             {
-              "url": "https://pics.dmm.co.jp/digital/video/xrl00097/xrl00097pl.jpg",
+              "url": "https://pics.dmm.co.jp/digital/video/mihd00021/mihd00021pl.jpg",
               "status": 200,
               "ok": true
             },
@@ -417,7 +417,7 @@
               "ok": true
             },
             {
-              "url": "https://pics.dmm.co.jp/digital/video/1fns00287/1fns00287pl.jpg",
+              "url": "https://pics.dmm.co.jp/digital/video/xrl00097/xrl00097pl.jpg",
               "status": 200,
               "ok": true
             }
@@ -455,11 +455,11 @@
           "ok": true
         },
         "last_commit": {
-          "last_commit": "2026-12-09T00:03:49Z",
+          "last_commit": "2026-12-10T00:03:38Z",
           "ok": true
         }
       },
-      "response_time_sec": 0.13,
+      "response_time_sec": 0.07,
       "score": {
         "total": 11,
         "passed": 10,
@@ -476,7 +476,7 @@
         "http": {
           "status_code": 200,
           "ok": true,
-          "response_time_sec": 0.11
+          "response_time_sec": 0.05
         },
         "css": {
           "has_stylesheet": false,
@@ -522,11 +522,11 @@
           "ok": true
         },
         "last_commit": {
-          "last_commit": "2026-12-09T00:03:27Z",
+          "last_commit": "2026-12-10T00:03:29Z",
           "ok": true
         }
       },
-      "response_time_sec": 0.11,
+      "response_time_sec": 0.05,
       "score": {
         "total": 11,
         "passed": 5,
@@ -543,7 +543,7 @@
         "http": {
           "status_code": 200,
           "ok": true,
-          "response_time_sec": 0.07
+          "response_time_sec": 0.05
         },
         "css": {
           "has_stylesheet": false,
@@ -589,11 +589,11 @@
           "ok": true
         },
         "last_commit": {
-          "last_commit": "2026-12-09T00:03:07Z",
+          "last_commit": "2026-12-10T00:03:07Z",
           "ok": true
         }
       },
-      "response_time_sec": 0.07,
+      "response_time_sec": 0.05,
       "score": {
         "total": 11,
         "passed": 5,
@@ -610,7 +610,7 @@
         "http": {
           "status_code": 200,
           "ok": true,
-          "response_time_sec": 0.1
+          "response_time_sec": 0.08
         },
         "css": {
           "has_stylesheet": true,
@@ -672,11 +672,11 @@
           "ok": true
         },
         "last_commit": {
-          "last_commit": "2026-12-09T00:08:45Z",
+          "last_commit": "2026-12-10T00:09:49Z",
           "ok": true
         }
       },
-      "response_time_sec": 0.1,
+      "response_time_sec": 0.08,
       "score": {
         "total": 11,
         "passed": 11,
